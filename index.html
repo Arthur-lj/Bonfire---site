@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonfire | O ponto de descanso no elo de fogo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="imagens/6742b.gif" alt="Fogueira do Bonfire" class="bonfire-logo">
+            <h1>BONFIRE</h1>
+        </div>
+
+        <nav>
+            <a href="#santuario">Santuário</a>
+            <a href="#jogos">Jogos</a>
+            <a href="#sobre">Sobre</a>
+        </nav>
+    </header>
+    <main>
+
+        <!-- bem vindo -->
+        <section id="santuario" class="welcome">
+            <h2>Bem vindo, Maculado.</h2>
+            <p>Viajante, antes de prosseguir, nos conte um pouco sobre ti.</p>
+
+            <form id="visitor-form">
+                <label for="visitor-name">Qual o seu nome?</label>
+                <input type="text" id="visitor-name" placeholder="Seu nome..." required>
+                <label for="favorite-game">Qual o seu jogo favorito?</label>
+                <input type="text" id="favorite-game" placeholder="Seu jogo favorito..." required>
+
+                <button type="submit">Entrar no Santuário</button>
+            </form>
+
+            <p id="welcome-message"></p>
+        </section>
+
+        <!-- parte do catalogo -->
+        <section id="jogos" class="catalog-section">
+            <div class="catalog-header">
+                <div>
+                    <h2>Catálogo do Santuário</h2>
+                    <p id="traveler-banner">Entre acima para registrar sua jornada.</p>
+                </div>
+
+                <input type="search" id="search-input" placeholder="Buscar jogos...">
+            </div>
+
+            <!-- filtro dos jogos -->
+            <div class="filter-bar">
+                <button type="button" class="cat-btn active" data-category="todos">Todos</button>
+                <button type="button" class="cat-btn" data-category="Souls-like">Souls-like</button>
+                <button type="button" class="cat-btn" data-category="RPG">RPG</button>
+                <button type="button" class="cat-btn" data-category="Ação">Ação</button>
+                <button type="button" class="cat-btn" data-category="Terror">Terror</button>
+                <button type="button" id="btn-favoritos" class="cat-btn fav-filter">Favoritos</button>
+            </div>
+
+            <!-- seleção dos jogos -->
+            <div id="games-grid" class="games-grid"></div>
+        </section>
+
+        <!-- sobre -->
+        <section id="sobre" class="about-section">
+            <h2>Sobre o Bonfire</h2>
+            <p>
+                Bonfire é um catálogo de jogos onde os usuários podem explorar, se organizar e dar feedbacks para diferentes jogos. 
+                 Utilizando a estética dos jogos da fromsoftware, como dark souls e elden ring como principal inspiração.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Bonfire &copy; 2026 — <strong>Arthur de Lima Jambo</strong> - Unama</p>
+        <p class="footer-sub">Projeto de autoria própria - catálogo de jogos</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
